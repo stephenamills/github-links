@@ -134,7 +134,3 @@ Apply what you learn to actual business decisions, not just textbook problems.
 - **Departmental budget:** Forecast expense using headcount, workload, labor rates and other operational drivers. Compare actual versus budget and explain material variances.
 - **SaaS unit economics:** Model revenue, cost of service, contribution margin and gross margin per customer. Test the effects of utilization, pricing and growth.
 - **Executive communication:** Present the business problem, investment, assumptions, financial outcomes, risks and recommended action on one page.
-
-## Access and exclusions
-
-The earlier recommendations for paid CFI certifications, IBM's Coursera FP&A program, University of Colorado's Finance for Technical Managers, BCG/Darden pricing specialization and other Coursera university courses are omitted because full free-course access was not established. Free introductory modules, trial access, and financial aid eligibility are not treated as full free courses. The previously suggested ACCA edX course is also omitted because current enrollment availability was not established; ACCA's public technical articles are retained instead. Free course alternatives have been added from Saylor, NPTEL, MIT, OpenLearn and ExcelIsFun. The collection complements, rather than duplicates, the separate InfoQ reading and presentation lists.
