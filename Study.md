@@ -14,7 +14,6 @@
   - Input: PDF or EPUB only
   - Output: cited answers across several books
   - Use: `nutshell`, `compare`
-  - Skip: `walk`, `course` (quizzes)
 
 ## 2. Connected notes
 
