@@ -25,9 +25,6 @@
 
 ## 3. One guide per lesson
 
-- `study-guide-claude` (already installed)
-  - Input: transcripts, PDFs, Excel workbooks
-  - Output: Markdown guides with diagrams
 - [lecture-transcript-to-notes](https://github.com/anatoledms/lecture-transcript-to-notes)
   - Output: Markdown walkthrough, checked references
 - [build-interactive-study-guides](https://github.com/vatsalp117/build-interactive-study-guides)
