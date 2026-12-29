@@ -1,5 +1,15 @@
 # Study links
 
+## Visuals
+
+https://academy.claude.com/tutorials/imagine-with-claude-student-guide
+https://academy.claude.com/use-cases/build-interactive-diagram-tools?destination=%2Fstrategy%2Fthree-steps-creating-diverse-organisation%3Fprog_id%3D19
+https://academy.claude.com/use-cases/visualize-the-mechanism-behind-an-explanation-mid-chat
+https://support.claude.com/en/articles/9002504-can-claude-produce-images
+
+https://openai.com/index/gpt-6-for-everyone/
+https://openai.com/index/how-we-built-intelligent-ui/
+
 ## 1. Many transcripts → a skill to ask and use
 
 - [book-to-skill](https://github.com/virgiliojr94/book-to-skill)
