@@ -1,44 +1,49 @@
-01–03 | Learn a method and practice it
-  --------------------------------------
+# Study links
 
-  https://github.com/vatsalp117/build-interactive-study-guides # Transcript + screenshots → offline interactive guide. Labels inferred steps in on-screen demos.
+## 1. Many transcripts → a skill to ask and use
 
-  https://github.com/kangarooking/cangjie-skill # Methods from books, talks, or podcasts → reusable agent skills. Tests when each method applies.
+- [book-to-skill](https://github.com/virgiliojr94/book-to-skill)
+  - Input: folder of documents, or a book
+  - Output: main ideas, chapter files, techniques, cheatsheet, glossary
+  - Use for: understanding a whole course
+- [cangjie-skill](https://github.com/kangarooking/cangjie-skill)
+  - Input: transcripts, books, podcasts, talks
+  - Output: skills built from the methods taught
+  - Use for: applying a course to real work
+- [the-knowledge-guy](https://github.com/vitalysim/the-knowledge-guy)
+  - Input: PDF or EPUB only
+  - Output: cited answers across several books
+  - Use: `nutshell`, `compare`
+  - Skip: `walk`, `course` (quizzes)
 
-  https://github.com/lowwwbank/anything-to-course # Source material → practice course. Attempt first → worked example → contrasting case → retry.
+## 2. Connected notes
 
+- [smart-notes-skill](https://github.com/onepathtofreedom/smart-notes-skill)
+  - Input: pasted transcripts or readings
+  - Output: linked Obsidian notes, topic index
+  - Setup: flashcards off
 
-  04–08 | Take notes and remember what you learn
-  ----------------------------------------------
+## 3. One guide per lesson
 
-  https://github.com/syuan03/skill-anything # Quizzes and flashcards by section, even for long sources. Exact source quotes carry over to Anki.
+- `study-guide-claude` (already installed)
+  - Input: transcripts, PDFs, Excel workbooks
+  - Output: Markdown guides with diagrams
+- [lecture-transcript-to-notes](https://github.com/anatoledms/lecture-transcript-to-notes)
+  - Output: Markdown walkthrough, checked references
+- [build-interactive-study-guides](https://github.com/vatsalp117/build-interactive-study-guides)
+  - Output: offline interactive web page
 
-  https://github.com/onepathtofreedom/smart-notes-skill # Merges recurring concepts into linked Obsidian notes. Flashcards test connections across lectures.
+## 4. Quiz-based
 
-  https://github.com/baney75/myelinate # Video tutor that asks what you remember before recapping. Timestamped questions point to the clip worth replaying.
+- [deeptutor](https://github.com/hkuds/deeptutor): course Q&A with page citations, graded questions
+- [anything-to-course](https://github.com/lowwwbank/anything-to-course): practice course
+- [myelinate](https://github.com/baney75/myelinate): tutor, drills
+- [Four-pass Feynman prompt](https://gist.github.com/suvojit-0x55aa/61053bd8c0b79a1b4f208272778e0247): explain, map, unpack, rebuild
+- [skill-anything](https://github.com/syuan03/skill-anything): quizzes, Anki flashcards
+- [retaincraft](https://github.com/kaixiad/retaincraft): spaced review
+- [Jane Street Socratic tutor](https://github.com/janestreet/agent_skills/): oral exam
+- [feynman](https://github.com/mbjornson/feynman): scored teach-back
 
-  https://github.com/anatoledms/lecture-transcript-to-notes # Captions → Markdown walkthrough. Flags missing demo steps and verifies the lecturer’s references.
+## 5. For teachers
 
-  https://github.com/kaixiad/retaincraft # Five study methods with effect sizes from Donoghue & Hattie’s 2021 meta-analysis (242 studies, ~169k participants). FSRS-5 schedules reviews.
-
-
-  09–12 | Ask better questions and test your understanding
-  --------------------------------------------------------
-
-  https://github.com/hkuds/deeptutor # Course-wide Q&A with page citations. Graded questions from your study path become a reusable practice bank.
-
-  https://github.com/janestreet/agent_skills/ # Jane Street’s Socratic oral exam. One question at a time, with a 0–5 mastery map for each subskill.
-
-  https://github.com/vitalysim/the-knowledge-guy # Ask several books one question. Chapter citations show where authors agree, add detail, or disagree.
-
-  https://gist.github.com/suvojit-0x55aa/61053bd8c0b79a1b4f208272778e0247 # Four-pass Feynman prompt for a paper, document, or codebase. Explain it → map it → unpack it → rebuild it.
-
-
-  13–15 | Quick reference, focused drills, and course design
-  ----------------------------------------------------------
-
-  https://github.com/virgiliojr94/book-to-skill # Technical book → chapter lookup, glossary, and decision tables. Loads just the chapter you need.
-
-  https://github.com/mbjornson/feynman # One-concept teach-back. Scores your explanation 1–10 and drills only the gaps until you reach 9/10.
-
-  https://github.com/biswarupbiswas/lecture-notes-skill # Syllabus with CO–PO articulation per NBA SAR. Generates aligned LaTeX/PDF lecture notes, tutorials, and exams.
+- [lecture-notes-skill](https://github.com/biswarupbiswas/lecture-notes-skill): syllabus, LaTeX/PDF notes, exams
